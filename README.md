@@ -71,7 +71,8 @@
 | 📄 产品/工程文档 | Lucky Look PRD、活动配置 Agent 教程、数据建模说明、移动课题方案 |
 | 🔀 开源 PR | BeeAI 已合并，DB-GPT / openapi-python-client / freezegun 待审 |
 | 🌐 独立站作品集 | worldvel.com 部署中，与本主页同步 |
-| 🎬 视频成品墙 | 7 条 AI 视频成片 + 2 首音乐，见下方视频墙 |
+| 🎬 视频成品墙 | 奶蛙 Rave / 电锯 vs 炎魔 / A3 火柴人 3 条成片 + 2 首音乐，见下方视频墙 |
+| 🔬 [SC 科普视频工作流](https://github.com/zwjym1/video-workflows) | 私有仓需权限：science-studio 成片 27 条 mp4（科普为主） + 3 个 Remotion 项目 |
 
 
 ## 🎬 视频成品墙
@@ -83,9 +84,7 @@
 | 🪩 奶蛙 × 豆奶 · 仓库 Rave DJ | 竖屏 720×1280 · 20.0s | 90 年代仓库 rave 双人 DJ，奶蛙替本人出场 |
 | 🪚 电锯头少年 vs 火焰恶魔 | 竖屏 720×1280 · 10.0s | 打斗小样，带音效 |
 | 🦴 A3 火柴人 · 原始人订阅 | 横屏 1280×720 · 15.0s | 分镜提示词包先行 |
-| 🎭 《你先说》双人对话文戏 | 竖屏 720×1280 · 10.0s | 三段镜头，人物一致性锁定 |
-| ✏️ 火柴人短片 B1 / B6 | 竖屏 720×1280 · 各 29.5s | 火柴人工作流叙事短片 |
-| 💬 《相亲也要走流程》 | 竖屏 704×1248 · 33.0s | 早期三段拼接样片 |
+| 🔬 [SC 科普视频工作流](https://github.com/zwjym1/video-workflows) | GitHub 私有仓（需权限）· 27 条 mp4 | science-studio 工作流成片：反物质 / 黑洞 / 离心泵 / 大坝 / 光遗传学 / V8 发动机 / 车轮效应 / 水上自行车等；另有 gradient-descent、pi-lesson、tesla-roadster Remotion 工程，配套 [ai-video-portfolio](https://github.com/zwjym1/ai-video-portfolio) 科普流水线 |
 | 🎵 音乐：《凌晨两点半》/《打工人 Cypher》 | 41.5s / 74.0s | 代码编曲 + 合成演唱 |
 
 ---
