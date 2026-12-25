@@ -1,4 +1,11 @@
-<sub>ZHAO WEIJIAN — SELECTED WORKS · 2026</sub>
+<sub>FIG.01 — SPECIMEN ARCHIVE · 蓝晒标本档案 · ZHAO WEIJIAN · 2026</sub>
+
+```text
+┌────────────────────────────────────────────────────────────┐
+│  标本编号 ZWJ-2028    采集地 齐鲁工业大学    状态 找日常实习  │
+│  习性 模型提议 · 规则判定 · 人工确认 · 失败不藏              │
+└────────────────────────────────────────────────────────────┘
+```
 
 # 赵伟健
 
@@ -12,9 +19,9 @@
 
 ---
 
-<sub>目 录</sub>
+<sub>标 本 目 录 — 点编号进抽屉</sub>
 
-| 编号 | 展品 | 一句话 |
+| 标本号 | 标本 | 观察记录 |
 |---|---|---|
 | 〇一 | [Lucky Look](#〇一--lucky-look) | SHEIN 挑战赛 TOP 10 / 200+，活动配置 Agent |
 | 〇二 | [Science Workbench](#〇二--science-workbench) | 数据工作流与 Agent 验收台，197 项测试 |
@@ -84,12 +91,12 @@ fork 上游（约 18.6k stars），增量在 `examples/sql-task-diagnosis`：
 
 ---
 
-<sub>工 具</sub>
+<sub>采 集 工 具</sub>
 
 `Python` `SQL` `FastAPI` `SQLAlchemy` `SQLite` `MCP` `Function Calling` `ReAct`
 `BM25 检索与来源引用` `评测设计与失败归因` `自动化测试 / CI` `Git / GitHub PR`
 
-<sub>方 法</sub>
+<sub>实 验 方 法</sub>
 
 一、先定判据，再写代码，验收样本先行。
 二、模型提议、规则判定、人工确认；涉及钱、库存、权限，模型不直接生效。
