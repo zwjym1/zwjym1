@@ -54,8 +54,23 @@
 
 增量与上游边界在 README 写明。
 
-### Energy Trust Space（团队）— 全国三等奖项目
+### [Energy Trust Space（团队）](https://gitee.com/MarvinQin/energy-trustspace) — 能源可信协作空间 · 全国三等奖
+> Gitee 团队仓（需项目权限，匿名访问受限）· 基于 SecretPad/SecretFlow 定制
 > 本人做 DID 公钥查询、签名/验签接口与拒绝路径，参与双节点 Apache Ratis 本地部署/恢复演练与 SQLite 投影核对
+
+
+## 🧱 全部成品墙
+
+| 成品 | 说明 |
+|---|---|
+| 🎮 **Shadow Echo 影子回声** | JS/TS Canvas 小游戏：3 秒影子追击、同色连击、双影子、空间重排、S–D 评级，单文件可玩原型 |
+| 🍀 [Lucky Look](https://github.com/zwjym1/lucky-look) | SHEIN TOP 10 活动配置 Agent，14/14、0/2,000 |
+| 🔬 [Science Workbench](https://github.com/zwjym1/science-workbench) | 197 测试、19/25、17 检索例 |
+| 🧭 [WrenAI 二改](https://github.com/zwjym1/WrenAI/tree/625758d3c98ebccfad04a357ff1f87ff4b9356e7/examples/sql-task-diagnosis) | SQL 诊断 9/9 |
+| ⚡ [Energy Trust Space](https://gitee.com/MarvinQin/energy-trustspace) | 团队全国三，Gitee 团队仓需权限 |
+| 📄 产品/工程文档 | Lucky Look PRD、活动配置 Agent 教程、数据建模说明、移动课题方案 |
+| 🔀 开源 PR | BeeAI 已合并，DB-GPT / openapi-python-client / freezegun 待审 |
+| 🌐 独立站作品集 | worldvel.com 部署中，与本主页同步 |
 
 ---
 
