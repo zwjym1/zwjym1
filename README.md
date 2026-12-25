@@ -79,7 +79,7 @@ fork 上游（约 18.6k stars），增量在 `examples/sql-task-diagnosis`：
 | 奶蛙 × 豆奶 · 仓库 Rave DJ | 竖屏 720×1280 · 20.0s | 90 年代仓库 rave 双人 DJ，奶蛙替本人出场 |
 | 电锯头少年 vs 火焰恶魔 | 竖屏 720×1280 · 10.0s | 打斗小样，带音效 |
 | A3 火柴人 · 原始人订阅 | 横屏 1280×720 · 15.0s | 分镜提示词包先行 |
-| [SC 科普视频工作流](https://github.com/zwjym1/video-workflows) | 私有仓需权限 · 27 条 mp4 | science-studio 成片：反物质 / 黑洞 / 离心泵 / 大坝 / 光遗传学 / V8 发动机 / 车轮效应 / 水上自行车等；另有 gradient-descent、pi-lesson、tesla-roadster Remotion 工程 |
+| [SC 科普视频工作流](https://github.com/zwjym1/video-workflows) | 公开仓 ✓ · 27 条 mp4 | science-studio 成片：反物质 / 黑洞 / 离心泵 / 大坝 / 光遗传学 / V8 发动机 / 车轮效应 / 水上自行车等；另有 gradient-descent、pi-lesson、tesla-roadster Remotion 工程 |
 | [ai-video-portfolio](https://github.com/zwjym1/ai-video-portfolio) | 公开仓 | 配套仓：科普视频流水线（04-science-video-pipeline）与成片终检，立绘说话 / 姿势切换等工具示例 |
 | 音乐：《凌晨两点半》《打工人 Cypher》 | 41.5s / 74.0s | 代码编曲 + 合成演唱 |
 
