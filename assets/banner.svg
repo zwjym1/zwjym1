@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="奶蛙守门：模型提议，规则判定，人工确认">
+  <rect width="1200" height="340" rx="28" fill="#dff3ec"/>
+  <circle cx="1080" cy="30" r="170" fill="#bfe6d8"/>
+  <circle cx="90" cy="330" r="130" fill="#cdeede"/>
+  <!-- frog -->
+  <g transform="translate(90,55)">
+    <ellipse cx="105" cy="120" rx="105" ry="95" fill="#fff8e7" stroke="#7ba889" stroke-width="8"/>
+    <circle cx="45" cy="42" r="34" fill="#fff8e7" stroke="#7ba889" stroke-width="8"/>
+    <circle cx="165" cy="42" r="34" fill="#fff8e7" stroke="#7ba889" stroke-width="8"/>
+    <circle cx="62" cy="112" r="24" fill="#20242a"/><circle cx="148" cy="112" r="24" fill="#20242a"/>
+    <circle cx="54" cy="104" r="8" fill="#fff"/><circle cx="140" cy="104" r="8" fill="#fff"/>
+    <ellipse cx="38" cy="152" rx="18" ry="10" fill="#f7b8c4"/><ellipse cx="172" cy="152" rx="18" ry="10" fill="#f7b8c4"/>
+    <path d="M82 152 Q105 172 128 152" fill="none" stroke="#20242a" stroke-width="7" stroke-linecap="round"/>
+    <path d="M105 22 C105 2 92 -8 76 -12 C82 8 92 18 105 22 C118 18 128 8 134 -12 C118 -8 105 2 105 22" fill="#57b368" stroke="#3d8a4c" stroke-width="4"/>
+    <rect x="78" y="190" width="54" height="62" rx="14" fill="#ffffff" stroke="#7ba889" stroke-width="6"/>
+    <rect x="88" y="178" width="34" height="18" rx="7" fill="#f3d9a4" stroke="#7ba889" stroke-width="5"/>
+  </g>
+  <text x="345" y="92" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="25" letter-spacing="4" fill="#3d8a4c">NAIWA GATEKEEPER · OPEN TO INTERN</text>
+  <text x="343" y="158" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="58" font-weight="800" fill="#17352a">模型提议，奶蛙守门</text>
+  <text x="345" y="205" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="28" fill="#33594a">规则判定 · 人工确认 · 失败不藏</text>
+  <g font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="21" font-weight="700">
+    <rect x="345" y="238" width="150" height="44" rx="22" fill="#17352a"/><text x="420" y="267" text-anchor="middle" fill="#fff">模型出草稿</text>
+    <text x="510" y="268" fill="#3d8a4c">→</text>
+    <rect x="545" y="238" width="150" height="44" rx="22" fill="#57b368"/><text x="620" y="267" text-anchor="middle" fill="#fff">程序校验</text>
+    <text x="710" y="268" fill="#3d8a4c">→</text>
+    <rect x="745" y="238" width="150" height="44" rx="22" fill="#f3d9a4"/><text x="820" y="267" text-anchor="middle" fill="#17352a">人工确认</text>
+    <text x="910" y="268" fill="#3d8a4c">→</text>
+    <rect x="945" y="238" width="150" height="44" rx="22" fill="#ffffff" stroke="#7ba889" stroke-width="3"/><text x="1020" y="267" text-anchor="middle" fill="#17352a">才生效</text>
+  </g>
+</svg>

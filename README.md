@@ -1,57 +1,60 @@
 <div align="center">
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║  ▶ INSERT COIN · OPEN TO INTERN · HI-SCORE 2028              ║
-║  PLAYER  ZWJ-2028   STAGE  齐鲁工业大学   MODE  找日常实习    ║
-║  SKILL   模型提议 · 规则判定 · 人工确认 · 失败不藏            ║
-╚══════════════════════════════════════════════════════════════╝
-```
+<img src="./assets/banner.svg" alt="奶蛙守门：模型提议，规则判定，人工确认" width="100%" />
 
-# 🕹️ 赵伟健
+# 赵伟健 · AI Agent Developer
 
-### `AI AGENT DEVELOPER` — AI 应用 / Agent 开发
+**齐鲁工业大学软件工程 2028 届** · GPA 4.0/5.0 · 专业前 10% · CET-4 489
 
-**模型提议 · 规则判定 · 人工确认**
+找日常实习：**5 天/周 · 6 个月以上 · 北上广深济杭，接受异地**
 
-齐鲁工业大学软件工程 2028 届在读，GPA 4.0/5.0，专业前 10%，CET-4 489。
-找日常实习：5 天/周 · 6 个月以上 · 北上广深济杭，接受异地。
-本人定规则、判据与验收，AI 生成代码初稿，逐项复核后合入。
-
-[3454134177@qq.com](mailto:3454134177@qq.com) · [worldvel.com](https://worldvel.com/)（作品集部署中）
-
-`🏆 TOP 10` `0/2,000 超发` `19/25 真实模型` `197 TESTS` `9/9 CLEAR` `BeeAI 已合并`
+[📮 3454134177@qq.com](mailto:3454134177@qq.com) · [worldvel.com](https://worldvel.com/)（作品集部署中）
 
 </div>
+
+> 本人定规则、判据与验收；AI 生成代码初稿，逐项复核后合入。
+> 涉及钱、库存、权限，模型不直接生效——先过规则，再过人。
+
+## 🐸 先看证据，不看口号
+
+| 证据 | 结果 | 在哪验 |
+|---|---|---|
+| SHEIN AI 创新挑战赛 O4 子赛项 | **TOP 10 / 200+**，独立完成 | [Lucky Look](https://github.com/zwjym1/lucky-look) |
+| 活动配置压测（合成数据） | 超发 **0 / 2,000**，验收样本 14/14 | Lucky Look |
+| Agent 验收台 | **197 项测试** · CI 四 job | [Science Workbench](https://github.com/zwjym1/science-workbench) |
+| 真实模型评测 | **19/25**（普通 18/19 · 边界 1/6，失败逐个归因） | Science Workbench |
+| SQL 失败诊断增量 | 用例 **9/9** | [WrenAI 二次开发](https://github.com/zwjym1/WrenAI/tree/625758d3c98ebccfad04a357ff1f87ff4b9356e7/examples/sql-task-diagnosis) |
+| 开源合并 | BeeAI PR **已合并** | [#2179](https://github.com/i-am-bee/beeai-framework/pull/2179) |
+
+🏅 全国大学生数字媒体科技作品及创意竞赛**全国三等奖（团队）** · 蓝桥杯省三等奖
+
+---
+
+## 🚪 奶蛙守的四道门 — 我怎么做 Agent
+
+```text
+① 模型提议    只出结构化草稿，不碰生效开关
+② 规则判定    时区 / 概率 / 库存 / 权限，程序确定性校验
+③ 人工确认    预览 diff，确认后才生效，可回滚
+④ 失败不藏    19/25 就写 19/25；合成数据明确标注
+```
+
+还没解锁：分布式、模型训练/微调、K8s、生产向量库。不写进简历，也不假装做过。
 
 ---
 
 ## 🎮 SELECT QUEST — 选关
 
-| 关卡 | 任务 | 通关奖励 |
-|---|---|---|
-| QUEST 01 | [Lucky Look](#quest-01--lucky-look) | SHEIN 挑战赛 TOP 10 / 200+，活动配置 Agent |
-| QUEST 02 | [Science Workbench](#quest-02--science-workbench) | 数据工作流与 Agent 验收台，197 项测试 |
-| QUEST 03 | [WrenAI 二次开发](#quest-03--wrenai-二次开发) | SQL 失败诊断增量，9/9 用例 |
-| QUEST 04 | [Energy Trust Space](#quest-04--energy-trust-space团队) | 团队全国三等奖，能源可信协作空间 |
-| QUEST 05 | [视频与音乐](#quest-05--视频与音乐) | SC 科普工作流 27 条成片 + 短片 + 音乐 |
-| QUEST 06 | [开源贡献](#quest-06--开源贡献) | BeeAI PR 已合并，余三待审 |
+### QUEST 01 · [Lucky Look](https://github.com/zwjym1/lucky-look) — 活动配置 Agent
 
-> 🏅 荣誉墙：SHEIN AI 创新挑战赛 O4 子赛项 **TOP 10**（200+ 有效作品，独立完成）；
-> 全国大学生数字媒体科技作品及创意竞赛**全国三等奖（团队）**；蓝桥杯省三等奖。
-
----
-
-### QUEST 01 · [Lucky Look](https://github.com/zwjym1/lucky-look)
-
-活动配置 Agent。运营一句话生成大促活动，模型只出结构化草稿，
-程序校验时区 / 概率 / 库存，预览确认后才生效，修改保留已发奖励、可回滚。
+运营一句话生成大促活动，模型只出结构化草稿，程序校验时区 / 概率 / 库存，
+预览确认后才生效，修改保留已发奖励、可回滚。
 
 `验收样本 14/14`　`本地压测超发 0/2,000`　`64 线程 · 合成数据`
 
-### QUEST 02 · [Science Workbench](https://github.com/zwjym1/science-workbench)
+### QUEST 02 · [Science Workbench](https://github.com/zwjym1/science-workbench) — 数据工作流与 Agent 验收台
 
-数据工作流与 Agent 验收台。CSV/JSON 归一导入、复合键去重、异常整批回滚、重启回执；
+CSV/JSON 归一导入、复合键去重、异常整批回滚、重启回执；
 stdio MCP、Function Calling / ReAct；BM25 + 哈希向量检索带来源摘录。
 
 `真实模型 19/25（普通 18/19 · 边界 1/6）`　`检索用例 17 条`　`197 项测试 · CI 四 job`
@@ -70,9 +73,8 @@ fork 上游（约 18.6k stars），增量在 `examples/sql-task-diagnosis`：
 基于 SecretPad / SecretFlow 定制。本人做 DID 公钥查询、签名/验签接口与拒绝路径，
 参与双节点 Apache Ratis 本地部署/恢复演练与 SQLite 投影核对。
 
-### QUEST 05 · 视频与音乐
-
-本人定题材/脚本/分镜并验收，AI 生成画面，明示不冒充实拍。时长为文件实测。
+<details>
+<summary><b>QUEST 05 · 视频与音乐</b>（点开）— 本人定题材/脚本/分镜并验收，AI 生成画面，明示不冒充实拍</summary>
 
 | 成品 | 规格 | 说明 |
 |---|---|---|
@@ -86,6 +88,8 @@ fork 上游（约 18.6k stars），增量在 `examples/sql-task-diagnosis`：
 其余成品：Shadow Echo 影子回声（JS/TS Canvas 小游戏，3 秒影子追击、S–D 评级，单文件可玩）；
 产品/工程文档（Lucky Look PRD、活动配置 Agent 教程、数据建模说明、移动课题方案）；
 独立站作品集（worldvel.com 部署中）。
+
+</details>
 
 ### QUEST 06 · 开源贡献
 
@@ -104,45 +108,17 @@ fork 上游（约 18.6k stars），增量在 `examples/sql-task-diagnosis`：
 `BM25 检索与来源引用` `评测设计与失败归因` `自动化测试 / CI` `Git / GitHub PR`
 
 ```text
-规则校验  ██████████████████░░  模型提议，程序守门
-评测归因  █████████████████░░░  19/25，失败逐个归因
+规则校验   ██████████████████░░  模型提议，程序守门
+评测归因   █████████████████░░░  19/25，失败逐个归因
 视频工作流 ██████████████████░░  SC 科普 27 条成片
 ```
-
-## 📜 玩家守则 — METHOD
-
-一、先定判据，再写代码，验收样本先行。
-二、模型提议、规则判定、人工确认；涉及钱、库存、权限，模型不直接生效。
-三、失败不藏：19/25 就写 19/25，边界 1/6 也写；合成数据明确标注。
-四、AI 协助明示，逐项复核，验收责任在本人。
-
-> 还没解锁：分布式、模型训练/微调、K8s、生产向量库。不写进简历，也不假装做过。
 
 ---
 
 <div align="center">
 
-```text
-GAME NOT OVER · LET'S BUILD
-```
+### 🐸 奶蛙说：草稿可以快，生效必须慢。
 
 找日常实习 — 5 天/周 · 6 个月以上 · 北上广深济杭 — [3454134177@qq.com](mailto:3454134177@qq.com)
 
 </div>
-
----
-
-## 📊 GitHub Stats · 代码统计
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zwjym1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="zwjym1 GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zwjym1&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=zwjym1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=560&lines=AI+Agent+Developer;Building+reliable+AI+workflows;Open+to+internship+opportunities" alt="Typing introduction" />
-</p>
