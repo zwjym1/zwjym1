@@ -129,3 +129,20 @@ GAME NOT OVER · LET'S BUILD
 找日常实习 — 5 天/周 · 6 个月以上 · 北上广深济杭 — [3454134177@qq.com](mailto:3454134177@qq.com)
 
 </div>
+
+---
+
+## 📊 GitHub Stats · 代码统计
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zwjym1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="zwjym1 GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zwjym1&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=zwjym1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=560&lines=AI+Agent+Developer;Building+reliable+AI+workflows;Open+to+internship+opportunities" alt="Typing introduction" />
+</p>
